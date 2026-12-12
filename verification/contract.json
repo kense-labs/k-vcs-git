@@ -1,0 +1,8 @@
+{
+  "scope": "纯 K 读取普通 Git 仓库 HEAD、松散分支或 packed-refs，支持 SHA-1、SHA-256 和分离头。未支持 worktree 指针、对象遍历、重命名或合并分析。",
+  "domain": "分离头长度 0 至 65 与十六进制破坏，检查错误不覆盖旧值。",
+  "mutant": [
+    "    if s.len != 40 && s.len != 64 { return false; } for c in s { if ascii::hex_value(c) < 0 { return false; } } return true;",
+    "    if s.len != 41 && s.len != 64 { return false; } for c in s { if ascii::hex_value(c) < 0 { return false; } } return true;"
+  ]
+}
